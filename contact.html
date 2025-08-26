@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact-form</title>
+    <style>
+        body {
+      font-family: Arial, sans-serif;
+      background: #f4f7f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .contact-form {
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .contact-form h2 {
+      margin-bottom: 20px;
+      text-align: center;
+      color: #333;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #555;
+    }
+
+.contact-form input{
+    width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      font-size: 14px;
+}
+.contact-form button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      background: #007BFF;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .contact-form button:hover {
+      background: #0056b3;
+    }
+    </style>
+</head>
+<body>
+    <form class="contact-form" action="#" method="post">
+    <h2>Contact Us</h2>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone">
+
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" name="subject" required placeholder="Enter subject">
+
+    <label for="inquiry">Inquiry Type</label>
+    <select id="inquiry" name="inquiry" required>
+      <option value="">-- Select an option --</option>
+      <option value="general">General Inquiry</option>
+      <option value="support">Support</option>
+      <option value="feedback">Feedback</option>
+      <option value="others">Others</option>
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" required placeholder="Write your message..."></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</body>
+</html>
